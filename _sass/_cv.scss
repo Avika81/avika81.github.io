@@ -21,8 +21,9 @@ div.container-link-button {
 
 @media (min-width: 768px) {
   .cv-date {
-    flex: 0 0 160px;
-    max-width: 160px;
+    flex: 0 0 auto;
+    width: auto;
+    min-width: 180px;
     text-align: center;
   }
 
