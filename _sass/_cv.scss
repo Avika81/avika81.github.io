@@ -6,9 +6,10 @@ div.container-link-button {
   margin-right: 0.5rem;
 }
 
-// Time-table rows: the date sits above the entry on narrow screens and in a
-// fixed-width column on wider ones, so long ranges such as
-// "Oct 2017 - Mar 2023" do not run into the title.
+// Time-table rows: the date sits above the entry on narrow screens and in its
+// own column on wider ones. The column is at least 180px, so titles line up,
+// and grows with the badge when a font or zoom setting makes it wider, so a
+// range such as "Oct 2017 - Mar 2023" never runs into the title.
 .cv-date,
 .cv-body {
   width: 100%;
