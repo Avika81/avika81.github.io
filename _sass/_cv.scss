@@ -6,6 +6,33 @@ div.container-link-button {
   margin-right: 0.5rem;
 }
 
+// Time-table rows: the date sits above the entry on narrow screens and in a
+// fixed-width column on wider ones, so long ranges such as
+// "Oct 2017 - Mar 2023" do not run into the title.
+.cv-date,
+.cv-body {
+  width: 100%;
+  padding: 0 15px;
+}
+
+.cv-body {
+  margin-top: 0.5rem;
+}
+
+@media (min-width: 768px) {
+  .cv-date {
+    flex: 0 0 160px;
+    max-width: 160px;
+    text-align: center;
+  }
+
+  .cv-body {
+    flex: 1 1 0;
+    min-width: 0;
+    margin-top: 0;
+  }
+}
+
 table.table-cv {
   background-color: transparent !important;
 
